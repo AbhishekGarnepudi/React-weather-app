@@ -1,5 +1,5 @@
 import React from 'react'
-import Weather from './components/Weather'
+import Weather from './components/weather/Weather'
 
 const App = () => {
   return (
